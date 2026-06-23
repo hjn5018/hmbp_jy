@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+EMAIL;TYPE=WORK:email@example.com
+FN:반가워요\, 지뇽이에요
+N:한;지뇽;;;
+ORG:(직장)폴리텍\, (부서)AI융합소프트웨어
+TEL;TYPE=CELL:+82(10)1234-5678
+TEL;TYPE=WORK:+82(2)9999-9999
+TITLE:(직책)학생
+URL:https://www.example.com
+END:VCARD
